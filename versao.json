@@ -1,10 +1,14 @@
 {
-  "versao": "0.2.1",
-  "arquivo": "zHub-Instalador-0.2.1.exe",
-  "tamanho": 19679844,
-  "sha256": "d4a26b182d553aa64afb5e69c476d6d9604c59c6ae10e1fc1e6487138cc5ffca",
+  "versao": "0.3.0",
+  "arquivo": "zHub-Instalador-0.3.0.exe",
+  "tamanho": 20516779,
+  "sha256": "a6a4d8456d3d882dd77422947b81d3013725a2ac657173c35e2ef2450bcf2d80",
   "mudancas": [
-    "Sair do zHub logo depois de abrir não o deixa mais preso.",
-    "Desligar \"Abrir com o Windows\" numa cópia do zHub não desliga mais o de outra."
+    "Relatório do PC: um resumo em frases do dia, da semana e do mês, com tempo de uso, desempenho, espaço, internet, saúde e seus programas.",
+    "Em Agora, o consumo do momento e o que mais pesa, atualizado a cada 5 segundos.",
+    "Em Desempenho, a média, o pico e a linha do tempo do que estava aberto e em uso.",
+    "Um lápis em Tempo de uso troca o nome de um programa no relatório.",
+    "Toda semana, um aviso dentro do zHub leva ao relatório da semana que passou.",
+    "A medição pode ser desligada em Configurações. Só o nome dos programas é guardado, e nada sai deste PC."
   ]
 }
