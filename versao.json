@@ -1,0 +1,13 @@
+{
+  "versao": "0.2.0",
+  "arquivo": "zHub-Instalador-0.2.0.exe",
+  "tamanho": 19678875,
+  "sha256": "22b4bcfe4803b06743e934194268e332d67fecc80c778bfe0a1af7d7926501c6",
+  "mudancas": [
+    "O zHub se atualiza sozinho: avisa quando há versão nova e, com um clique, baixa, fecha, atualiza e abre de novo.",
+    "O zHub ganhou cor própria: o branco, a junção das cores de todos os programas.",
+    "Janela sem a barra do Windows, como o Tasker e o ManyIdles.",
+    "Ícone com borda em todos os tamanhos.",
+    "O ícone de um programa atualizado por fora do zHub também muda na lista."
+  ]
+}
